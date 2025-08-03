@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+<body class="font-sans text-sm text-gray-800 w-[1440px] h-auto mx-auto">
+    <div class="bg-black text-white text-center py-2 text-xs h-[48px]" >
+        Summer Sale for All Swim Suits And Free Express Delivery — Off 50%! <a href="#" class="underline ml-1 leading-[24px]">ShopNow</a>
+    </div>
+
+    <header class="w-full border-b border-gray-300 py-4" >
+        <div class="flex items-center justify-between max-w-[1170px] mx-auto">
+            <h1 class="text-2xl font-bold">Exclusive</h1>
+            <nav class="space-x-6 text-sm">
+                <a href="Index.HTML" class="px-6 py-2 rounded hover:bg-red-600 transition">Home</a>
+                <a href="#" class="hover:underline">Contact</a>
+                <a href="#" class="hover:underline">About</a>
+                <a href="Login.HTML" class="hover:underline">Sign Up</a>
+            </nav>
+        <!-- Search -->
+            <div class="flex items-center gap-4">
+                <!-- Search box -->
+                <div class="relative">
+                    <input type="text" placeholder="What are you looking for?" class="pl-4 pr-10 py-1.5 border rounded-full w-[250px] focus:outline-none"
+                    />
+                    <img src="assets/image/Component 2.svg" alt="Search" class="absolute right-3 top-2 w-4 h-4 opacity-60" />
+                </div>
+
+                <!-- icon trái tim -->
+                <a href="#"><img src="assets/image/Wishlist.svg" alt="Favorite" class="w-6 h-6 hover:opacity-70 transition duration-200"/></a>
+
+                <!-- Ảnh giỏ hàng -->
+                <a href="#"><img src="assets/image/Cart1.svg" alt="Cart" class="w-6 h-6 hover:opacity-70 transition duration-200"/></a>
+                
+                <!--Ảnh người dùng -->
+                <a href="#"><img src="assets/image/user.svg" alt="User" class="w-6 h-6 hover:opacity-70 transition duration-200"/></a>
+            </div>
+        </div>
+    </header>
+     <div class="max-w-[1170px] mx-auto py-10">
+        <nav class="text-gray-500 text-xs mb-6">
+            <a href="#" class="hover:underline">Account</a> /
+            <a href="#" class="hover:underline">Gaming</a> /
+            <span>Havic HV G-92 Gamepad</span>
+        </nav>
+
+        <div class="flex flex-col lg:flex-row gap-16">
+             <div class="flex flex-col-reverse lg:flex-row gap-5">
+                 <!-- images Trái -->
+                <div class="flex lg:flex-col gap-4 overflow-x-auto lg:overflow-visible p-2">
+                    <img src="assets/image/Frame 919.svg" alt="" class="thumb-img"/>
+                    <img src="assets/image/Frame 897.svg" alt="" class="thumb-img"/>
+                    <img src="assets/image/Frame 896.svg" alt="" class="thumb-img"/>
+                    <img src="assets/image/Frame 895.svg" alt="" class="thumb-img"/>
+                </div>
+                <!-- images Phải -->
+                <div class="w-full max-w-[500px] h-[600px] bg-gray-100 flex items-center justify-center rounded-md p-4">
+                    <img src="assets/image/Frame 894.png" alt="" class="max-w-full max-h-full object-contain" />
+                </div>
+            </div>
+
+            <div class="flex-1">
+                <h2 class="text-2xl font-semibold mb-2">Havic HV G-92 Gamepad</h2>
+                
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="text-yellow-500">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i> </div>
+                    <span class="text-gray-500 text-xs">(150 Reviews)</span>
+                    <span class="w-[1px] h-4 bg-gray-300"></span> <span class="text-green-500 text-xs">In Stock</span>
+                </div>
+
+                <p class="text-3xl font-bold mb-4">$192.00</p>
+                <p class="text-gray-700 leading-relaxed mb-6 border-b border-gray-200 pb-6">
+                    Playstation 5 Controller Skin High quality vinyl with air channel adhesive for easy bubble free install & mess free removal Pressure sensitive.
+                </p>
+
+                <div class="flex items-center gap-4 mb-6">
+                    <span class="font-medium text-gray-700">Colours:</span>
+                </div>
+
+                <div class="flex items-center gap-4 mb-8">
+                    <span class="font-medium text-gray-700">Size:</span>
+                    <div class="flex gap-2">
+                        <div class="w-8 h-8 flex items-center justify-center border border-black-500 rounded-md">XS</div>
+                        <div class="w-8 h-8 flex items-center justify-center border border-black-500 rounded-md">S</div>
+                        <div class="w-8 h-8 flex items-center justify-center border border-red-500 rounded-md cursor-pointer bg-red-50">M</div>
+                        <div class="w-8 h-8 flex items-center justify-center border border-black-500 rounded-md">L</div>
+                        <div class="w-8 h-8 flex items-center justify-center border border-black-500 rounded-md">XL</div>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="flex border border-gray-300 rounded-md overflow-hidden">
+                        <button id="minus-qty-btn" class="px-4 py-2 bg-gray-100 hover:bg-gray-200 transition duration-200">-</button>
+                        <input type="number" id="quantity-input" value="1" min="1" class="w-16 text-center focus:outline-none"/>
+                        <button id="plus-qty-btn" class="px-4 py-2 bg-gray-100 hover:bg-gray-200 transition duration-200">+</button>
+                    </div>
+                    <button class="bg-red-500 text-white px-8 py-3 rounded-md font-medium hover:bg-red-600 transition duration-200">Buy Now</button>
+                </div>
+
+                <div class="border border-gray-200 rounded-md">
+                    <div class="p-4 flex items-center gap-4 border-b border-gray-200">
+                        <i class="fas fa-truck text-2xl text-gray-700"></i>
+                        <div>
+                            <h4 class="font-medium text-gray-800">Free Delivery</h4>
+                            <p class="text-xs text-gray-500">Enter your postal code for Delivery Availability</p>
+                        </div>
+                    </div>
+                    <div class="p-4 flex items-center gap-4">
+                        <i class="fas fa-undo-alt text-2xl text-gray-700"></i>
+                        <div>
+                            <h4 class="font-medium text-gray-800">Return Delivery</h4>
+                            <p class="text-xs text-gray-500">Free 30 Days Delivery Returns. <a href="#" class="underline">Details</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <section class="left-[135px] w-[1170px]  mx-auto py-10">
+        <div class="mb-6">
+            <h4 class="text-sm text-red-500 font-semibold flex items-center gap-2">
+                <span class="w-5 h-10 bg-red-500 rounded-sm inline-block"></span>
+                    Relate Item
+            </h4>
+        </div>
+        <div class="flex gap-[30px] overflow-x-auto py-10">
+            <div class="w-[270px] h-[350px] flex flex-col hover:shadow-md transition">
+                <img src="assets/image/HAVIT HV-G92.png" class="w-[270px] h-[350px]" />
+            </div>
+            <div class="w-[270px] h-[350px] flex flex-col hover:shadow-md transition">
+                <img src="assets/image/AK-900.png" class="w-[270px] h-[350px]" />
+            </div>
+            <div class="w-[270px] h-[350px] flex flex-col hover:shadow-md transition">
+                <img src="assets/image/IPS LCD Ggaming.png" class="w-[270px] h-[350px]" />
+            </div>
+            <div class="w-[270px] h-[350px] flex flex-col hover:shadow-md transition">
+                <img src="assets/image/RGB liquid CPU.svg" class="w-[270px] h-[350px]" />
+            </div>
+        
+        </div>        
+    </section>
+
+    <footer class="mx-auto w-[1440px] h-[440px] py-15 relative ">
+        <img src="assets/image/Footer.png" alt="">
+    </footer>
+
+
+    </body>
+    </html>
